@@ -112,7 +112,7 @@ public class Main {
 
             jogadorAtual = (jogadorAtual.equals("Preto")) ? "Branco" : "Preto";
 
-        } while(i >= 0 && i <= 7 && j >= 0 && j <= 7 && linha >= 0 && linha <= 7 && coluna >= 0 && coluna <= 7 &&
+        } while((i >= 0 && i <= 7) && (j >= 0 && j <= 7) && (linha >= 0 && linha <= 7) && (coluna >= 0 && coluna <= 7) &&
                 tabuleiro[linha][coluna] == ' ' && (tabuleiro[i][j] == 'b' || tabuleiro[i][j] == 'B' ||
                 tabuleiro[i][j] == 'p' || tabuleiro[i][j] == 'P'));
 
